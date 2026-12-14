@@ -10,7 +10,7 @@
   const FLOORS = [[0, 5], [0, 5], [0, 4], [0, 3], [0, 3]];
   const DEPTH = 3, H = 0.82, SLAB = 0.1, CX = 2.5, CZ = 1.5;
   const TREES = [[-1.1, 3.9, 0.95], [0.7, 4.3, 0.75], [4.6, 4.2, 0.9], [6.3, 3.4, 1.05], [6.4, 0.5, 0.8], [-1.2, -0.7, 0.85], [2.6, -1.2, 0.8]];
-  const CRANE = [-1.2, 1.4];
+  const CRANE = [-1.2, 1.4], MAST = FLOORS.length * H + 1.3;
 
   // What each research interest does to the model.
   const REST = { gap: 0, out: 0, panel: 1, frame: 1, net: 0, sun: 0, crane: 0, reuse: 0 };
@@ -136,7 +136,7 @@
   }
 
   function crane(t, top) {
-    const [x, z] = CRANE, k = ease(p.crane), mast = (FLOORS.length * H + 1.7) * k, swing = still ? 0.2 : 0.35 * Math.sin(t * 0.5);
+    const [x, z] = CRANE, k = ease(p.crane), mast = MAST * k, swing = still ? 0.2 : 0.35 * Math.sin(t * 0.5);
     ctx.globalAlpha = k;
     ctx.strokeStyle = '#ff9a4d'; ctx.lineWidth = Math.max(1, scale * 0.035);
     const s = 0.12;
@@ -157,8 +157,10 @@
     sy = Math.sin(yaw); cy = Math.cos(yaw); sp = Math.sin(pitch); cp = Math.cos(pitch);
     const tall = FLOORS.length * (H + p.gap);
     // Room needed above and below the building's base, for any rotation.
-    const below = 5.7 * sp + 0.25, above = Math.max(5.7 * sp, tall * cp + 2.9 * sp) + 0.25 + p.crane * 1.1 + p.sun * 0.3;
-    scale = Math.min(w / (10.6 + p.sun * 1.6), h / (above + below));
+    const below = 5.7 * sp + 0.25, roof = Math.max(5.7 * sp, tall * cp + 2.9 * sp) + 0.25;
+    const tower = (MAST + 0.6) * cp + 3.8 * sp + 0.15; // crane at the far side of the site
+    const above = roof + p.crane * Math.max(0, tower - roof) + p.sun * Math.max(0, 6.35 - roof);
+    scale = Math.min(w / (11.6 + p.sun * 0.6), h / (above + below));
     oy = h / 2 + (above - below) / 2 * scale;
 
     // Light: fixed for the studio view, a moving sun for building performance.
