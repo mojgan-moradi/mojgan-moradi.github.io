@@ -4,20 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mojgan Moradi | Construction Management, Michigan State University</title>
-<meta name="description" content="Mojgan Moradi is a Ph.D. student in Construction Management at Michigan State University, working on AI-assisted construction procurement, circular economy, and housing and building performance.">
+<meta name="description" content="Mojgan Moradi is a PhD student in Construction Management at Michigan State University, working on artificial intelligence, construction procurement, and digital technologies for project delivery.">
+<meta name="theme-color" content="#18453b">
 <meta property="og:title" content="Mojgan Moradi">
-<meta property="og:description" content="Ph.D. student in Construction Management at Michigan State University.">
+<meta property="og:description" content="AI, construction procurement, and digital technologies for project delivery. PhD student at Michigan State University.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://mojgan-moradi.github.io/">
 <link rel="canonical" href="https://mojgan-moradi.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23235847'/%3E%3Ctext x='16' y='22.5' font-family='Georgia,serif' font-size='18' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2318453b'/%3E%3Cpath d='M16 5l10 5.5v11L16 27 6 21.5v-11z' fill='%23fff'/%3E%3Cpath d='M16 16l10-5.5v11L16 27z' fill='%23ff7a1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;display=swap">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mojgan Moradi",
-  "jobTitle": "Ph.D. Student in Construction Management",
+  "jobTitle": "PhD Student in Construction Management",
   "affiliation": { "@type": "CollegeOrUniversity", "name": "Michigan State University" },
   "sameAs": [
     "https://scholar.google.com/citations?user=HK8tw2kAAAAJ&hl=en",
@@ -29,223 +34,254 @@
 </head>
 <body>
 <a class="skip" href="#about">Skip to content</a>
-<div class="layout">
 
-<header class="side">
-  <h1>Mojgan Moradi</h1>
-  <p class="cred">WELL AP</p>
-  <p class="role">
-    <strong>Ph.D. Student in Construction Management</strong>
-    <span>School of Planning, Design, and Construction<br>Michigan State University<br>East Lansing, MI, USA</span>
-  </p>
-  <ul class="links">
-    <li><a href="mailto:mojgan@msu.edu">mojgan@msu.edu</a></li>
-    <li><a href="https://scholar.google.com/citations?user=HK8tw2kAAAAJ&amp;hl=en">Google Scholar</a></li>
-    <li><a href="https://www.linkedin.com/in/mojgan-moradi-well-ap-37a94887/">LinkedIn</a></li>
-    <li><a href="https://orcid.org/0000-0003-4871-2173">ORCID</a></li>
-  </ul>
-  <a class="button" href="assets/CV_Mojgan_Moradi.pdf">Download CV (PDF)</a>
-  <nav aria-label="Sections">
+<header class="bar" id="bar">
+  <a class="brand" href="#top">Mojgan Moradi</a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Sections">
     <a href="#about">About</a>
     <a href="#publications">Publications</a>
     <a href="#projects">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
-    <a href="#service">Leadership and service</a>
-    <a href="#awards">Honors and awards</a>
     <a href="#skills">Skills</a>
-    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<main>
+<main id="top">
 
-<section id="about">
+<section class="hero band" aria-label="Introduction">
+  <div class="intro">
+    <h1>Mojgan Moradi</h1>
+    <p class="role">PhD student in Construction Management</p>
+    <p class="place">School of Planning, Design, and Construction<br>Michigan State University, East Lansing</p>
+    <p class="cred">WELL AP, LEED Green Associate, Fitwel Ambassador</p>
+    <p class="cta">
+      <a class="button" href="assets/CV_Mojgan_Moradi.pdf">Download CV</a>
+      <a class="button line" href="mailto:mojgan@msu.edu">Email me</a>
+    </p>
+    <p class="profiles">
+      <a href="https://scholar.google.com/citations?user=HK8tw2kAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/mojgan-moradi-well-ap-37a94887/">LinkedIn</a>
+      <a href="https://orcid.org/0000-0003-4871-2173">ORCID</a>
+    </p>
+  </div>
+  <div class="stage">
+    <canvas id="model" role="img" aria-label="Interactive architectural model of a stepped five-storey building. Choosing a research interest changes what the model shows."></canvas>
+    <p class="caption"><span id="caption" aria-live="polite">Choose a research interest to see the building through it.</span> <span class="hint">Drag to rotate.</span></p>
+  </div>
+  <h2 class="vh">Research interests</h2>
+  <div class="themes" id="themes">
+    <div class="theme" data-theme="digital">
+      <h3><button type="button" aria-pressed="false">Construction management and digitalization</button></h3>
+      <p>AI-assisted construction procurement, supply chain management, building information modeling (BIM), and virtual design and construction (VDC).</p>
+      <a class="related" href="#publications" data-topic="digital">Related publications</a>
+    </div>
+    <div class="theme" data-theme="circular">
+      <h3><button type="button" aria-pressed="false">Sustainable construction and circular economy</button></h3>
+      <p>Circular procurement, life cycle thinking, resource efficiency, and sustainable construction practices.</p>
+      <a class="related" href="#publications" data-topic="circular">Related publications</a>
+    </div>
+    <div class="theme" data-theme="performance">
+      <h3><button type="button" aria-pressed="false">Housing and building performance</button></h3>
+      <p>Sustainable and affordable housing, residential energy efficiency, building physics, and indoor environmental quality.</p>
+      <a class="related" href="#publications" data-topic="performance">Related publications</a>
+    </div>
+    <div class="theme" data-theme="ai">
+      <h3><button type="button" aria-pressed="false">Computational methods and AI</button></h3>
+      <p>Machine learning, optimization, geospatial analytics, and data-driven decision support.</p>
+      <a class="related" href="#publications" data-topic="ai">Related publications</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about">
   <h2>About</h2>
-  <p class="lede">I am a Ph.D. student in Construction Management at Michigan State University, advised by Dr. Armin Yeganeh. My doctoral research investigates procurement pathways and practitioner needs to inform AI-assisted scope interpretation, proposal evaluation, and risk assessment in construction.</p>
-  <p class="lede">I trained as an architect, with a master’s degree in architecture and energy, and worked as a sustainability architect before moving into construction research.</p>
+  <p class="lede">I am a PhD student in Planning, Design, and Construction at Michigan State University, specializing in Construction Management. My research interests connect artificial intelligence, construction procurement, and digital technologies to practical challenges in project delivery.</p>
+  <div class="two">
+    <p>My current focus is on how AI and automated workflows can support decisions involving materials, suppliers, subcontractors, and professional services. I aim to connect research with industry professionals’ needs, identifying where these tools can provide meaningful support and how their outputs can remain transparent, reviewable, and useful.</p>
+    <p>My broader interests include BIM and virtual design and construction (VDC), circular construction, sustainable project delivery, and contractual frameworks that support circular economy goals. I also contribute to research on AI in education, exploring how students can use these tools while developing independent thinking and sound judgment.</p>
+  </div>
 </section>
 
-<section id="interests">
-  <h2>Research interests</h2>
-  <dl class="topics">
-    <div><dt>Construction management and digitalization</dt><dd>AI-assisted construction procurement, supply chain management, building information modeling (BIM), and virtual design and construction (VDC).</dd></div>
-    <div><dt>Sustainable construction and circular economy</dt><dd>Circular procurement, life cycle thinking, resource efficiency, and sustainable construction practices.</dd></div>
-    <div><dt>Housing and building performance</dt><dd>Sustainable and affordable housing, residential energy efficiency, building physics, and indoor environmental quality.</dd></div>
-    <div><dt>Computational methods and AI</dt><dd>Machine learning, optimization, geospatial analytics, and data-driven decision support.</dd></div>
-  </dl>
-</section>
 
-<section id="publications">
+<section class="band" id="publications">
   <h2>Publications</h2>
+  <div class="tools" role="search">
+    <label class="vh" for="q">Search publications</label>
+    <input id="q" type="search" placeholder="Search title, author or journal" autocomplete="off">
+    <div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" data-topic="" aria-pressed="true">All topics</button><button type="button" class="chip" data-topic="digital" aria-pressed="false">Digital construction</button><button type="button" class="chip" data-topic="circular" aria-pressed="false">Circular economy</button><button type="button" class="chip" data-topic="performance" aria-pressed="false">Housing and performance</button><button type="button" class="chip" data-topic="ai" aria-pressed="false">AI and computation</button></div>
+    <p id="count" role="status"></p>
+  </div>
 
-  <h3 class="group">Peer-reviewed journal articles</h3>
+  <div class="pubgroup"><h3>Peer-reviewed journal articles</h3>
   <ol class="pubs">
-    <li><span class="when">2026</span><div>
-      <p class="title">From circular strategies to life-cycle impacts: A systematic review of strategies, indicators and digital enablers in sustainable buildings</p>
+    <li data-topics="circular digital"><span class="when">2026</span><div>
+      <p class="title"><a href="https://doi.org/10.1108/SASBE-05-2026-0479">From circular strategies to life-cycle impacts: A systematic review of strategies, indicators and digital enablers in sustainable buildings</a></p>
       <p class="by"><b>Moradi, M.</b>, &amp; McCuen, T. L.</p>
       <p class="venue"><i>Smart and Sustainable Built Environment</i>. Advance online publication. <a href="https://doi.org/10.1108/SASBE-05-2026-0479">doi:10.1108/SASBE-05-2026-0479</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button><button type="button" class="topic" data-topic="circular">Circular economy</button><button type="button" class="topic" data-topic="digital">Digital construction</button></p>
     </div></li>
-    <li><span class="when">2026</span><div>
-      <p class="title">Factors affecting IEQ in housing: A systematic review of occupant perceptions and evaluations</p>
+    <li data-topics="performance"><span class="when">2026</span><div>
+      <p class="title"><a href="https://doi.org/10.3390/buildings16102006">Factors affecting IEQ in housing: A systematic review of occupant perceptions and evaluations</a></p>
       <p class="by">Bhattacharjee, S., Akter Surma, S., &amp; <b>Moradi, M.</b></p>
       <p class="venue"><i>Buildings, 16</i>(10), Article 2006. <a href="https://doi.org/10.3390/buildings16102006">doi:10.3390/buildings16102006</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button><button type="button" class="topic" data-topic="performance">Housing and performance</button></p>
     </div></li>
-    <li><span class="when">2026</span><div>
-      <p class="title">Adaptive climate zoning for sustainable energy performance of window systems: A comparative study of unsupervised clustering algorithms</p>
+    <li data-topics="performance ai"><span class="when">2026</span><div>
+      <p class="title"><a href="https://doi.org/10.1007/s12053-026-10427-4">Adaptive climate zoning for sustainable energy performance of window systems: A comparative study of unsupervised clustering algorithms</a></p>
       <p class="by"><b>Moradi, M.</b></p>
       <p class="venue"><i>Energy Efficiency, 19</i>, Article 26. <a href="https://doi.org/10.1007/s12053-026-10427-4">doi:10.1007/s12053-026-10427-4</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button><button type="button" class="topic" data-topic="performance">Housing and performance</button><button type="button" class="topic" data-topic="ai">AI and computation</button></p>
     </div></li>
-    <li><span class="when">2023</span><div>
-      <p class="title">Space-technological and architectural methodology and process towards design of long-term habitats for scientific human missions on Mars</p>
+    <li data-topics=""><span class="when">2023</span><div>
+      <p class="title"><a href="https://doi.org/10.1016/j.mex.2023.102270">Space-technological and architectural methodology and process towards design of long-term habitats for scientific human missions on Mars</a></p>
       <p class="by">Amini, K., <b>Moradi, M.</b>, Ebadi, P., Vosoughi, B., &amp; Dehghani, E.</p>
       <p class="venue"><i>MethodsX, 11</i>, Article 102270. <a href="https://doi.org/10.1016/j.mex.2023.102270">doi:10.1016/j.mex.2023.102270</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button></p>
     </div></li>
-    <li><span class="when">2022</span><div>
-      <p class="title">Design of a set of habitat units and the corresponding surrounding cluster for long-term settlement in the pre-terraforming era on Mars</p>
+    <li data-topics=""><span class="when">2022</span><div>
+      <p class="title"><a href="https://doi.org/10.1016/j.icarus.2022.115119">Design of a set of habitat units and the corresponding surrounding cluster for long-term settlement in the pre-terraforming era on Mars</a></p>
       <p class="by">Amini, K., <b>Moradi, M.</b>, Ebadi, P., Vosoughi, B., Dehghani, E., &amp; Fayaz, R.</p>
       <p class="venue"><i>Icarus, 385</i>, Article 115119. <a href="https://doi.org/10.1016/j.icarus.2022.115119">doi:10.1016/j.icarus.2022.115119</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button></p>
     </div></li>
-    <li><span class="when">2019</span><div>
-      <p class="title">Recognizing the values of Kashan historic urban context for achieving appropriate regeneration (case study: Sarpelleh passageway)</p>
+    <li data-topics=""><span class="when">2019</span><div>
+      <p class="title"><a href="https://doi.org/10.3390/heritage2020088">Recognizing the values of Kashan historic urban context for achieving appropriate regeneration (case study: Sarpelleh passageway)</a></p>
       <p class="by">Rezazadeh Ardebili, M., Rezazadeh Ardebili, R., &amp; <b>Moradi, M.</b></p>
       <p class="venue"><i>Heritage, 2</i>(2), 1390–1403. <a href="https://doi.org/10.3390/heritage2020088">doi:10.3390/heritage2020088</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button></p>
     </div></li>
-  </ol>
+  </ol></div>
 
-  <h3 class="group">Manuscripts under review</h3>
+  <div class="pubgroup"><h3>Manuscripts under review</h3>
   <ol class="pubs">
-    <li><span class="when">2026</span><div>
+    <li data-topics="performance"><span class="when">2026</span><div>
       <p class="title">Facade Strategies for Net-Zero Energy Buildings: A Comprehensive Review of Energy, Resiliency, Health, and Cost</p>
       <p class="by">Heidari Matin, N., Shadravan, Sh., Azizi, Sh., &amp; <b>Moradi, M.</b></p>
       <p class="venue"><i>Energy and Buildings</i>. <span class="tag">Minor revision</span></p>
+      <p class="acts"><button type="button" class="topic" data-topic="performance">Housing and performance</button></p>
     </div></li>
-  </ol>
+  </ol></div>
 
-  <h3 class="group">Conference papers</h3>
+  <div class="pubgroup"><h3>Conference papers</h3>
   <ol class="pubs">
-    <li><span class="when">2026</span><div>
-      <p class="title">Global adoption of ISO 59000 circular economy standards in construction: A cross-country benchmarking study using normalized circularity indicators</p>
+    <li data-topics="circular" data-date="2026, April 14–17"><span class="when">2026</span><div>
+      <p class="title"><a href="https://doi.org/10.29007/l8wg">Global adoption of ISO 59000 circular economy standards in construction: A cross-country benchmarking study using normalized circularity indicators</a></p>
       <p class="by"><b>Moradi, M.</b>, McCuen, T., &amp; Scott, L.</p>
       <p class="venue"><i>Proceedings of the 62nd Annual ASC International Conference</i>, California, USA, April 14–17. <i>EPiC Series in Built Environment, 7</i>, 515–524. <a href="https://doi.org/10.29007/l8wg">doi:10.29007/l8wg</a></p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button><button type="button" class="topic" data-topic="circular">Circular economy</button></p>
     </div></li>
-    <li><span class="when">2026</span><div>
+    <li data-topics="performance" data-date="2026, March 18–19"><span class="when">2026</span><div>
       <p class="title">The impact and adoption patterns of WELL Building Standard certification in multifamily housing: A global analysis of health- and wellness-focused residential market</p>
       <p class="by">Bhattacharjee, S., &amp; <b>Moradi, M.</b></p>
       <p class="venue"><i>8th Residential Building Design and Construction Conference (RBDCC)</i>, Pennsylvania, USA, March 18–19.</p>
+      <p class="acts"><button type="button" class="copy">Copy citation</button><button type="button" class="topic" data-topic="performance">Housing and performance</button></p>
     </div></li>
-  </ol>
+  </ol></div>
 
-  <h3 class="group">Submitted conference abstracts</h3>
+  <div class="pubgroup"><h3>Submitted conference abstracts</h3>
   <ol class="pubs">
-    <li><span class="when">2026</span><div>
+    <li data-topics="digital ai"><span class="when">2026</span><div>
       <p class="title">AI-enabled decision support for construction procurement: Integrating scope interpretation, proposal evaluation, and predictive risk assessment</p>
       <p class="by"><b>Moradi, M.</b>, &amp; Yeganeh, A.</p>
       <p class="venue">Abstract submitted to the <a href="https://i3ce2027.org/">ASCE International Conference on Computing in Civil Engineering (i3CE 2027)</a>, Seattle, WA, USA.</p>
+      <p class="acts"><button type="button" class="topic" data-topic="digital">Digital construction</button><button type="button" class="topic" data-topic="ai">AI and computation</button></p>
     </div></li>
-  </ol>
+  </ol></div>
+  <p class="none" id="none" hidden>No publications match. <button type="button" id="clear">Clear search and topic</button></p>
 </section>
 
-<section id="projects">
+<section class="band" id="projects">
   <h2>Research projects and proposal development</h2>
-  <div class="entry"><p class="when">2026–Present</p><div>
+  <div class="three">
+    <article><p class="when">2026–Present</p>
     <h3>AI-assisted construction procurement</h3>
     <p class="where">Doctoral research, Michigan State University</p>
-    <p>Investigating procurement pathways and practitioner needs to inform AI-assisted scope interpretation, supplier and subcontractor proposal evaluation, and risk assessment. Developing a literature-based research foundation and a proposed decision-support framework.</p>
-  </div></div>
-  <div class="entry"><p class="when">2026</p><div>
+    <p>Investigating procurement pathways and practitioner needs to inform AI-assisted scope interpretation, supplier and subcontractor proposal evaluation, and risk assessment. Developing a literature-based research foundation and a proposed decision-support framework.</p></article>
+    <article><p class="when">2026</p>
     <h3>NSF IUSE proposal development</h3>
     <p class="where">Proposal contributor, Michigan State University</p>
-    <p>Contributed to an NSF IUSE proposal on generative AI-assisted education in undergraduate STEM, focusing on AI-assisted learning, independent performance, automation bias, and appropriate reliance on generative AI.</p>
-  </div></div>
-  <div class="entry"><p class="when">2026</p><div>
+    <p>Contributed to an NSF IUSE proposal on generative AI-assisted education in undergraduate STEM, focusing on AI-assisted learning, independent performance, automation bias, and appropriate reliance on generative AI.</p></article>
+    <article><p class="when">2026</p>
     <h3>AGC AI Roadmap: Technology Adoption for Small and Mid-Sized Contractors</h3>
-    <p>Graduate Research Contributor for Release 2, collecting and reviewing AI tools. Contributed to Release 3 report development, technology evaluation, and implementation frameworks for construction contractors.</p>
-  </div></div>
+    <p>Graduate Research Contributor for Release 2, collecting and reviewing AI tools. Contributed to Release 3 report development, technology evaluation, and implementation frameworks for construction contractors.</p></article>
+  </div>
 </section>
 
-<section id="experience">
-  <h2>Experience</h2>
-  <div class="entry"><p class="when">Jan 2026–Present</p><div>
-    <h3>Graduate Research Assistant</h3>
-    <p class="where">School of Planning, Design, and Construction, Michigan State University</p>
-    <p>Conduct research on housing affordability, residential sustainability, and community development. Apply machine learning, geospatial analytics, and statistical methods to housing research. Contribute to literature reviews, data collection, and manuscript preparation.</p>
-  </div></div>
-  <div class="entry"><p class="when">Aug 2024–Dec 2025</p><div>
-    <h3>Graduate Research Assistant</h3>
-    <p class="where">Gibbs College of Architecture, University of Oklahoma</p>
-    <p>Collected, organized, and analyzed research data using statistical and computational tools. Conducted literature reviews to identify research gaps and document findings.</p>
-  </div></div>
-  <div class="entry"><p class="when">Aug 2023–May 2024</p><div>
-    <h3>Graduate Teaching Assistant</h3>
-    <p class="where">Gibbs College of Architecture, University of Oklahoma</p>
-    <p>Courses: Methods I, Methods II, Design Studio 5, and LEED Seminar. Held weekly office hours to support student learning, graded assignments and exams, and participated in departmental discussions on teaching strategies and methods.</p>
-  </div></div>
-  <div class="entry"><p class="when">Nov 2020–May 2023</p><div>
-    <h3>Sustainability Architect</h3>
-    <p class="where">Babak Ghafari Architecture Design Studio, Tehran, Iran</p>
-    <p><i>Restoration of Lake Chapel, Italy (competition):</i> addressed design and construction challenges and developed Revit and AutoCAD drawings and models.</p>
-    <p><i>Abkenar Villa House, Gilan, Iran:</i> integrated sustainable practices and materials, coordinated trade partners and vendors, conducted site visits, and supported project delivery.</p>
-  </div></div>
+<section class="band tint" id="experience">
+  <div class="headrow"><h2>Experience</h2><button type="button" class="plain" id="openall" aria-expanded="false">Show all details</button></div>
+  <div class="sched" id="sched">
+    <div class="axis" id="axis" aria-hidden="true"></div>
+    <h3>Research, teaching and practice</h3>
+    <details class="job work" open data-from="2026-01" data-to="">
+      <summary><span class="what"><b>Graduate Research Assistant</b><span>School of Planning, Design, and Construction, Michigan State University</span><span class="when">Jan 2026–Present</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p>Conduct research on housing affordability, residential sustainability, and community development. Apply machine learning, geospatial analytics, and statistical methods to housing research. Contribute to literature reviews, data collection, and manuscript preparation.</p></div>
+    </details>
+    <details class="job work" data-from="2024-08" data-to="2025-12">
+      <summary><span class="what"><b>Graduate Research Assistant</b><span>Gibbs College of Architecture, University of Oklahoma</span><span class="when">Aug 2024–Dec 2025</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p>Collected, organized, and analyzed research data using statistical and computational tools. Conducted literature reviews to identify research gaps and document findings.</p></div>
+    </details>
+    <details class="job work" data-from="2023-08" data-to="2024-05">
+      <summary><span class="what"><b>Graduate Teaching Assistant</b><span>Gibbs College of Architecture, University of Oklahoma</span><span class="when">Aug 2023–May 2024</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p>Courses: Methods I, Methods II, Design Studio 5, and LEED Seminar. Held weekly office hours to support student learning, graded assignments and exams, and participated in departmental discussions on teaching strategies and methods.</p></div>
+    </details>
+    <details class="job work" data-from="2020-11" data-to="2023-05">
+      <summary><span class="what"><b>Sustainability Architect</b><span>Babak Ghafari Architecture Design Studio, Tehran, Iran</span><span class="when">Nov 2020–May 2023</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p><i>Restoration of Lake Chapel, Italy (competition):</i> addressed design and construction challenges and developed Revit and AutoCAD drawings and models.</p>
+    <p><i>Abkenar Villa House, Gilan, Iran:</i> integrated sustainable practices and materials, coordinated trade partners and vendors, conducted site visits, and supported project delivery.</p></div>
+    </details>
+    <h3>Leadership and service</h3>
+    <details class="job serve" data-from="2026-08" data-to="">
+      <summary><span class="what"><b>Finance Committee Member</b><span>Council of Graduate Students (COGS), Michigan State University</span><span class="when">Aug 2026–Present</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p>Review graduate student funding requests and financial proposals; contribute to funding recommendations and resource allocation discussions.</p></div>
+    </details>
+    <details class="job serve" data-from="2024-11" data-to="">
+      <summary><span class="what"><b>Ad hoc peer reviewer</b><span>For five journals</span><span class="when">Nov 2024–Present</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p><i>Applied Spatial Analysis and Policy</i>; <i>Discover Environment</i>; <i>Energy for Sustainable Development</i>; <i>Journal of Building Engineering</i>; <i>Modeling Earth Systems and Environment</i>.</p></div>
+    </details>
+    <details class="job serve" data-from="2025-08" data-to="2025-12">
+      <summary><span class="what"><b>Construction Science Graduate Student Senate Representative</b><span>Student Government Association (SGA), University of Oklahoma</span><span class="when">Aug 2025–Dec 2025</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p>Represented the Construction Science division and contributed to discussions on university policies, funding decisions, and academic initiatives.</p></div>
+    </details>
+    <details class="job serve" data-from="2025-08" data-to="2025-12">
+      <summary><span class="what"><b>NISO Peer Mentor</b><span>Office of Global Engagement, University of Oklahoma</span><span class="when">Aug 2025–Dec 2025</span></span><span class="track" aria-hidden="true"><i></i></span></summary>
+      <div class="more"><p>Supported new international students with cultural adjustment, campus resources, and academic onboarding; organized social events and group discussions.</p></div>
+    </details>
+  </div>
 </section>
 
-<section id="education">
+<section class="band" id="education">
   <h2>Education</h2>
-  <div class="entry"><p class="when">In progress</p><div>
-    <h3>Ph.D., Planning, Design and Construction (Construction Management)</h3>
-    <p class="where">Michigan State University, East Lansing, MI</p>
-    <p>Advisor: Dr. Armin Yeganeh. Graduate coursework: Construction Project Management &amp; Information Systems, Contracts and Legal Issues in Construction, Advanced Cost Estimating, and Advanced Virtual Design and Construction.</p>
-  </div></div>
-  <div class="entry"><p class="when">Transferred to MSU</p><div>
-    <h3>Ph.D. studies, Construction Management</h3>
-    <p class="where">University of Oklahoma, Norman, OK</p>
-    <p>Graduate coursework: BIM for Constructors, Environmental Modeling, Construction Fundamentals, Applied Project Management, Preconstruction Services, and Heavy Civil Construction Project Management.</p>
-  </div></div>
-  <div class="entry"><p class="when">2020</p><div>
-    <h3>M.Arch., Architecture and Energy (Sustainability)</h3>
-    <p class="where">Iran University of Art, Tehran, Iran. CGPA 4.00/4.00</p>
-    <p>Selected coursework: Architecture and Energy Design Studio I–II, Renewable Energy Systems, Heat Transfer, Building Energy Management, and Architecture, Climate, and Comfort.</p>
-  </div></div>
-  <div class="entry"><p class="when">2017</p><div>
-    <h3>B.Arch., Architectural Engineering</h3>
-    <p class="where">University of Tehran, Tehran, Iran. CGPA 3.90/4.00</p>
-  </div></div>
+  <div class="rows">
+    <article><p class="when">In progress</p><div><h3>Ph.D., Planning, Design and Construction (Construction Management)</h3><p class="where">Michigan State University, East Lansing, MI</p><p>Advisor: Dr. Armin Yeganeh. Graduate coursework: Construction Project Management &amp; Information Systems, Contracts and Legal Issues in Construction, Advanced Cost Estimating, and Advanced Virtual Design and Construction.</p></div></article>
+    <article><p class="when">Transferred to MSU</p><div><h3>Ph.D. studies, Construction Management</h3><p class="where">University of Oklahoma, Norman, OK</p><p>Graduate coursework: BIM for Constructors, Environmental Modeling, Construction Fundamentals, Applied Project Management, Preconstruction Services, and Heavy Civil Construction Project Management.</p></div></article>
+    <article><p class="when">2020</p><div><h3>M.Arch., Architecture and Energy (Sustainability)</h3><p class="where">Iran University of Art, Tehran, Iran. CGPA 4.00/4.00</p><p>Selected coursework: Architecture and Energy Design Studio I–II, Renewable Energy Systems, Heat Transfer, Building Energy Management, and Architecture, Climate, and Comfort.</p></div></article>
+    <article><p class="when">2017</p><div><h3>B.Arch., Architectural Engineering</h3><p class="where">University of Tehran, Tehran, Iran. CGPA 3.90/4.00</p></div></article>
+  </div>
 </section>
 
-<section id="service">
-  <h2>Leadership and service</h2>
-  <div class="entry"><p class="when">Aug 2026–Present</p><div>
-    <h3>Finance Committee Member</h3>
-    <p class="where">Council of Graduate Students (COGS), Michigan State University</p>
-    <p>Review graduate student funding requests and financial proposals; contribute to funding recommendations and resource allocation discussions.</p>
-  </div></div>
-  <div class="entry"><p class="when">Nov 2024–Present</p><div>
-    <h3>Ad hoc peer reviewer</h3>
-    <p><i>Applied Spatial Analysis and Policy</i>; <i>Discover Environment</i>; <i>Energy for Sustainable Development</i>; <i>Journal of Building Engineering</i>; <i>Modeling Earth Systems and Environment</i>.</p>
-  </div></div>
-  <div class="entry"><p class="when">Aug 2025–Dec 2025</p><div>
-    <h3>Construction Science Graduate Student Senate Representative</h3>
-    <p class="where">Student Government Association (SGA), University of Oklahoma</p>
-    <p>Represented the Construction Science division and contributed to discussions on university policies, funding decisions, and academic initiatives.</p>
-  </div></div>
-  <div class="entry"><p class="when">Aug 2025–Dec 2025</p><div>
-    <h3>NISO Peer Mentor</h3>
-    <p class="where">Office of Global Engagement, University of Oklahoma</p>
-    <p>Supported new international students with cultural adjustment, campus resources, and academic onboarding; organized social events and group discussions.</p>
-  </div></div>
+<section class="band split" id="awards">
+  <div><h2>Honors and awards</h2>
+    <ul class="list">
+      <li><span class="when">2025</span><div><h3>Lemon Family Graduate Scholarship and Fellowship</h3><p class="where">Oklahoma, USA</p></div></li>
+      <li><span class="when">2025</span><div><h3>3rd Place, TEXO/ASC Region 5 Design-Build Competition</h3><p class="where">Texas, USA</p></div></li>
+      <li><span class="when">2023</span><div><h3>4th Place, GIS Day Graduate Student Poster Award</h3><p class="where">Oklahoma, USA</p></div></li>
+      <li><span class="when">2019</span><div><h3>Top-Ranked Graduate Student</h3><p class="where">University of Art, Tehran, Iran. Ranked 1st among 15 M.Arch. students in Architecture and Energy.</p></div></li>
+      <li><span class="when">2016</span><div><h3>Academic Excellence Award</h3><p class="where">University of Tehran, Iran. Ranked in the top 20% of 70 undergraduate students in Architectural Engineering.</p></div></li>
+      <li><span class="when">2011</span><div><h3>Iranian University Entrance Exam (Konkour) Distinction</h3><p class="where">Iran. Ranked 354th among approximately 300,000 participants in the Mathematics and Physics track; received a full undergraduate scholarship.</p></div></li>
+    </ul></div>
+  <div id="certifications"><h2>Certifications</h2>
+    <ul class="list">
+      <li><span class="when">2025</span><div><h3>Fitwel Ambassador</h3><p class="where">Center for Active Design (CfAD)</p></div></li>
+      <li><span class="when">2025</span><div><h3>WELL AP</h3><p class="where">International WELL Building Institute (IWBI)</p></div></li>
+      <li><span class="when">2025</span><div><h3>Bluebeam Certified Professional</h3><p class="where">Bluebeam, Inc. <a href="https://www.credly.com/go/dEqInGuT">Verify credential</a></p></div></li>
+      <li><span class="when">2024</span><div><h3>LEED Green Associate</h3><p class="where">Green Business Certification Inc. (GBCI)</p></div></li>
+    </ul></div>
 </section>
 
-<section id="awards" class="tight">
-  <h2>Honors and awards</h2>
-  <div class="entry"><p class="when">2025</p><div><h3>Lemon Family Graduate Scholarship and Fellowship</h3><p class="where">Oklahoma, USA</p></div></div>
-  <div class="entry"><p class="when">2025</p><div><h3>3rd Place, TEXO/ASC Region 5 Design-Build Competition</h3><p class="where">Texas, USA</p></div></div>
-  <div class="entry"><p class="when">2023</p><div><h3>4th Place, GIS Day Graduate Student Poster Award</h3><p class="where">Oklahoma, USA</p></div></div>
-  <div class="entry"><p class="when">2019</p><div><h3>Top-Ranked Graduate Student</h3><p class="where">University of Art, Tehran, Iran. Ranked 1st among 15 M.Arch. students in Architecture and Energy.</p></div></div>
-  <div class="entry"><p class="when">2016</p><div><h3>Academic Excellence Award</h3><p class="where">University of Tehran, Iran. Ranked in the top 20% of 70 undergraduate students in Architectural Engineering.</p></div></div>
-  <div class="entry"><p class="when">2011</p><div><h3>Iranian University Entrance Exam (Konkour) Distinction</h3><p class="where">Iran. Ranked 354th among approximately 300,000 participants in the Mathematics and Physics track; received a full undergraduate scholarship.</p></div></div>
-</section>
-
-<section id="skills">
+<section class="band" id="skills">
   <h2>Technical skills</h2>
   <dl class="skills">
     <div><dt>Programming and AI</dt><dd>Python (coding and scripting), PyTorch, TensorFlow, scikit-learn, NumPy, pandas, Optuna, generative AI, machine learning, and optimization.</dd></div>
@@ -259,38 +295,26 @@
   </dl>
 </section>
 
-<section id="certifications" class="tight">
-  <h2>Certifications</h2>
-  <div class="entry"><p class="when">2025</p><div><h3>Fitwel Ambassador</h3><p class="where">Center for Active Design (CfAD)</p></div></div>
-  <div class="entry"><p class="when">2025</p><div><h3>WELL AP</h3><p class="where">International WELL Building Institute (IWBI)</p></div></div>
-  <div class="entry"><p class="when">2025</p><div><h3>Bluebeam Certified Professional</h3><p class="where">Bluebeam, Inc. <a href="https://www.credly.com/go/dEqInGuT">Verify credential</a></p></div></div>
-  <div class="entry"><p class="when">2024</p><div><h3>LEED Green Associate</h3><p class="where">Green Business Certification Inc. (GBCI)</p></div></div>
-</section>
+</main>
 
-<footer>
-  <p>Mojgan Moradi, East Lansing, Michigan. <a href="mailto:mojgan@msu.edu">mojgan@msu.edu</a></p>
+<footer class="band" id="contact">
+  <h2>Contact</h2>
+  <p class="mail"><a href="mailto:mojgan@msu.edu">mojgan@msu.edu</a></p>
+  <p class="cta">
+    <button type="button" class="button" id="copymail">Copy email address</button>
+    <a class="button line" href="assets/CV_Mojgan_Moradi.pdf">Download CV</a>
+  </p>
+  <div class="foot">
+    <p>School of Planning, Design, and Construction<br>Michigan State University, East Lansing, MI, USA</p>
+    <p class="profiles">
+      <a href="https://scholar.google.com/citations?user=HK8tw2kAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/mojgan-moradi-well-ap-37a94887/">LinkedIn</a>
+      <a href="https://orcid.org/0000-0003-4871-2173">ORCID</a>
+    </p>
+  </div>
 </footer>
 
-</main>
-</div>
-
-<script>
-// Mark the section being read in the sidebar.
-(function () {
-  var links = [].slice.call(document.querySelectorAll('nav a'));
-  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-  function update() {
-    var current = 0;
-    targets.forEach(function (s, i) { if (s.getBoundingClientRect().top < innerHeight * 0.35) current = i; });
-    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) current = links.length - 1;
-    links.forEach(function (a, i) {
-      if (i === current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
-    });
-  }
-  addEventListener('scroll', update, { passive: true });
-  addEventListener('resize', update);
-  update();
-})();
-</script>
+<script src="js/model.js"></script>
+<script src="js/site.js"></script>
 </body>
 </html>
