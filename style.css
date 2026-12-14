@@ -158,9 +158,10 @@ html:not(.js) .caption, html:not(.js) #model, html:not(.js) .tools, html:not(.js
 /* Contact */
 footer { background: var(--field); color: #fff; }
 footer a { color: #fff; }
-.mail { margin-top: 14px; font-size: 1.25rem; font-weight: 600; line-height: 1.3; }
+footer h2 { font-size: 1.375rem; line-height: 1.2; letter-spacing: 0; }
+.mail { margin-top: 8px; font-weight: 500; }
 .mail a { text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-.foot { margin-top: 48px; padding-top: 20px; border-top: 1px solid #ffffff38; color: #cfe0da; }
+.foot { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ffffff38; color: #cfe0da; }
 #copymail { min-width: 12.6rem; justify-content: center; }
 
 @media (max-width: 1000px) {
